@@ -6,7 +6,7 @@
 
 <table style="border:none;">
 <tr>
-<td width="60%" valign="top">
+<td width="50%" valign="top">
 
 ### 👩‍💻 About Me
 
@@ -34,13 +34,13 @@
 #### Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,flask,fastapi,java&perline=4" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,flask,fastapi,java&perline=10" />
 </p>
 
 #### Database & Cloud
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,prisma,supabase,aws,docker&perline=3" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,prisma,supabase,aws,docker&perline=8" />
 </p>
 
 
