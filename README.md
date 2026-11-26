@@ -19,7 +19,7 @@
 
 </td>
 
-<td width="40%" align="center" valign="middle">
+<td width="50%" align="center" valign="middle">
 
 <img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" width="320">
 
@@ -56,7 +56,7 @@
 #### Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,postman,git,github,figma,vite,tailwind,linux&perline=3" />
+  <img src="https://skillicons.dev/icons?i=vscode,postman,git,github,figma,vite,tailwind,linux&perline=10" />
 </p>
 
 
