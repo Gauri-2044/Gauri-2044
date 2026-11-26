@@ -34,7 +34,7 @@
 #### Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,flask,fastapi,java&perline=10" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,flask,fastapi,java&perline=12" />
 </p>
 
 #### Database & Cloud
